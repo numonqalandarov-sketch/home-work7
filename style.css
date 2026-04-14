@@ -112,3 +112,89 @@ input, select {
     font-weight: 700;
 }
 
+/* Вторая секция */
+.main2 {
+    background-color: white;
+    padding: 80px 0;
+    color: #252b42;
+}
+
+.container2 {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.box-text {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.box-text h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.box-text p {
+    color: #737373;
+}
+
+/* Сетка для карточек */
+.row2 {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.card1 {
+    flex: 1;
+    border: 1px solid #dce9f8;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.card-top {
+    background-color: #8ec2f2; /* Голубой верх */
+    padding: 30px;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-weight: bold;
+}
+
+.icon1 {
+    background: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #8ec2f2;
+    font-size: 20px;
+}
+
+.card-bottom {
+    padding: 30px;
+    background: white;
+}
+
+.card-bottom ul {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+.card-bottom li {
+    color: #737373;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.card-bottom a {
+    color: #23a6f0;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+

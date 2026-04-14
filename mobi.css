@@ -3,7 +3,7 @@
         flex-direction: column;
         gap: 15px;
     }
-    
+
     .nav1 {
         display: flex;
         flex-direction: column;
@@ -34,5 +34,17 @@
 
     .btn2 {
         margin-left: 0;
+    }
+
+    .row2 {
+        flex-direction: column;
+    }
+
+    .box-text h2 {
+        font-size: 28px;
+    }
+
+    .card1 {
+        margin-bottom: 20px;
     }
 }
