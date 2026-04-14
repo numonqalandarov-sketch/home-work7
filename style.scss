@@ -1,0 +1,16 @@
+
+@mixin mixbutton($bgCol, $size){
+padding: 10px 30px;
+background-color: $bgCol;
+color: white; 
+border: none ;
+border-radius: 10px;
+font-size: $size;
+}
+
+.btn1{
+@include mixbutton(green, 25px)
+}
+.btn2{
+@include mixbutton(rgb(89, 89, 185), 50px);
+}
