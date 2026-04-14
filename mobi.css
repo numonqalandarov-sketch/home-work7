@@ -47,4 +47,16 @@
     .card1 {
         margin-bottom: 20px;
     }
+
+    .row3 {
+        flex-direction: column;
+    }
+
+    .box-text3 h2 {
+        font-size: 30px;
+    }
+
+    .card3 {
+        margin-bottom: 20px;
+    }
 }
